@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+    <TextView android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="막대를 누르거나 옆으로 움직이세요"
+        android:textSize="19sp" />
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="40dp" android:layout_height="wrap_content"
+            android:text="A" android:textSize="22sp" />
+        <LinearLayout android:id="@+id/alphaBar" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:background="#777777" />
+        <TextView android:id="@+id/alphaText" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:text="255" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="40dp" android:layout_height="wrap_content"
+            android:text="R" android:textSize="22sp" />
+        <LinearLayout android:id="@+id/redBar" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:background="#FF0000" />
+        <TextView android:id="@+id/redText" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:text="0" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="40dp" android:layout_height="wrap_content"
+            android:text="G" android:textSize="22sp" />
+        <LinearLayout android:id="@+id/greenBar" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:background="#00FF00" />
+        <TextView android:id="@+id/greenText" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:text="0" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="40dp" android:layout_height="wrap_content"
+            android:text="B" android:textSize="22sp" />
+        <LinearLayout android:id="@+id/blueBar" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:background="#0000FF" />
+        <TextView android:id="@+id/blueText" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:text="0" />
+    </LinearLayout>
+    <Button android:id="@+id/btReset" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="초기화"
+        android:onClick="resetColor" />
+    <TextView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="결과 색상" />
+    <LinearLayout android:id="@+id/colorBox"
+        android:layout_width="match_parent" android:layout_height="140dp"
+        android:background="#FF000000" />
+</LinearLayout>
